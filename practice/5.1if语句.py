@@ -4,5 +4,3 @@ for agent in agents:
         print(agent.upper())
     else:
         print(agent.title())
-        agent = 'deepseek'
-        agent == 'deepseek'
